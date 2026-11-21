@@ -14,7 +14,7 @@ import {
     SiPaperswithcode,
     SiYoutube
 } from "@icons-pack/react-simple-icons";
-import {Footer} from "@/app/Footer";
+import {Footer} from "@/components/Footer";
 import {useTheme} from "next-themes";
 
 export default function PedroSelector() {
