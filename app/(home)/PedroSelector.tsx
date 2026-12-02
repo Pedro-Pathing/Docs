@@ -1,21 +1,14 @@
 'use client';
-import {useEffect, useMemo, useState} from "react";
-import Particles, {initParticlesEngine} from "@tsparticles/react";
-import {loadSlim} from "@tsparticles/slim";
+import { useEffect, useMemo, useState } from "react";
+import Particles, { initParticlesEngine } from "@tsparticles/react";
+import { loadSlim } from "@tsparticles/slim";
 import particlesOptions from "@/app/(home)/particlesOptions";
 import Row from "@/app/(home)/Row";
 import Item from "@/app/(home)/Item";
-import {Book, Leaf, Moon, NewspaperIcon, Package, SplinePointer, Sun} from "lucide-react";
-import {
-    SiDiscord,
-    SiGithub,
-    SiInstagram, SiLetterboxd, SiPaperlessngxHex,
-    SiPaperspace,
-    SiPaperswithcode,
-    SiYoutube
-} from "@icons-pack/react-simple-icons";
-import {Footer} from "@/app/Footer";
-import {useTheme} from "next-themes";
+import { Book, Moon, NewspaperIcon, SplinePointer, Sun } from "lucide-react";
+import { SiDiscord, SiGithub, SiInstagram, SiYoutube } from "@icons-pack/react-simple-icons";
+import { Footer } from "@/app/Footer";
+import { useTheme } from "next-themes";
 
 export default function PedroSelector() {
     const [init, setInit] = useState(false);
@@ -68,7 +61,7 @@ export default function PedroSelector() {
                           title="Ivy"
                           iconClassName="border-green-500/65 bg-green-500/10"
                           description="A minimal command-based control flow framework"
-                          icon={<Leaf className="text-green-500 size-full"/>}/>
+                          icon={<img src="/ivy-icon.svg" alt="Ivy Logo" className="w-full"/>}/>
                     <Item href="https://visualizer.pedropathing.com"
                           title="Visualizer"
                           iconClassName="border-purple-600/65 bg-purple-600/10"
