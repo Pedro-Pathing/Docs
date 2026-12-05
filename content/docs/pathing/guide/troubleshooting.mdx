@@ -7,4 +7,8 @@ description: Common issues you may run into
 **A:** A likely cause of this exception is that the OpMode required you to move your robot. If you stopped the OpMode before moving your robot,
 this produces a divide-by-zero, and therefore induces an output of ∞. To avoid this error, you should move your robot before stopping the OpMode. The exception is handled gracefully, meaning that you don't need to restart the robot; you can simply restart the procedure.
 
+**Q: Why did FTC Dashboard stop working after I switched to Pedro 3.0?**
+
+**A:** Pedro's AutoTune already includes [Sloth](https://github.com/Dairy-Foundation/Sloth), which can cause issues with the standard version of FTC Dashboard. Slothboard is a version of Dashboard that works with Sloth. Follow the [Slothboard guide](/docs/pathing/guide/slothboard) to swap out the Gradle dependency. You can keep your existing imports and `@Config` annotations.
+
 More will be added later
