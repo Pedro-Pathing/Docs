@@ -3,7 +3,7 @@ import type {ReactNode} from 'react';
 import {baseOptions} from '@/app/layout.config';
 import {source} from '@/lib/source';
 import {GithubInfo} from "fumadocs-ui/components/github-info";
-import {Footer} from '@/app/Footer';
+import {Footer} from '@/components/Footer';
 
 export default function Layout({children}: { children: ReactNode }) {
     return (

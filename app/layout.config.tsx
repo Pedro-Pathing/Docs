@@ -1,5 +1,5 @@
 import type { BaseLayoutProps, LinkItemType } from 'fumadocs-ui/layouts/shared';
-import Discord from "@/app/Discord";
+import Discord from "@/components/Discord";
 
 /**
  * Shared layout configurations

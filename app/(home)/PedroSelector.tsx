@@ -7,7 +7,7 @@ import Row from "@/app/(home)/Row";
 import Item from "@/app/(home)/Item";
 import { Book, Moon, NewspaperIcon, SplinePointer, Sun } from "lucide-react";
 import { SiDiscord, SiGithub, SiInstagram, SiYoutube } from "@icons-pack/react-simple-icons";
-import { Footer } from "@/app/Footer";
+import { Footer } from "@/components/Footer";
 import { useTheme } from "next-themes";
 
 export default function PedroSelector() {
