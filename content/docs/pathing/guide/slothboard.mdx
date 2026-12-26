@@ -1,0 +1,25 @@
+---
+title: Slothboard
+description: Using FTC Dashboard with Pedro 3.0
+---
+
+Pedro 3.0's AutoTune already includes [Sloth](https://github.com/Dairy-Foundation/Sloth), so you don't need to install Sloth separately.
+
+If you also use FTC Dashboard, switch to **Slothboard**. It's the version of FTC Dashboard that works with Sloth.
+
+## Switch to Slothboard
+
+1. In Android Studio, search your project for `com.acmerobotics.dashboard:dashboard`. You'll usually find it in `build.dependencies.gradle` or `TeamCode/build.gradle`.
+2. Replace the entire `implementation` line for FTC Dashboard with this one:
+
+   ```groovy
+   implementation 'com.acmerobotics.slothboard:dashboard:0.3.2+0.6.0'
+   ```
+
+3. Click **Sync Now**. Once Gradle finishes syncing, run **TeamCode** to install the app on your robot.
+
+You can keep your existing Dashboard imports and `@Config` annotations.
+
+## Getting a duplicate class error?
+
+Search both Gradle files for `com.acmerobotics.dashboard:dashboard`. If you find the old dependency, remove that line and keep the Slothboard line. Then sync Gradle and run **TeamCode** again.
